@@ -1,0 +1,1 @@
+{"id":"/assets/index-d6gfcgg1.js","path":"/assets/index-d6gfcgg1.js","sha":"70838d5619404ce81b9145fd3e55aa58a5bae48b","mime_type":"application/javascript","size":324190,"site_id":"87cfcf1b-807d-4737-af36-63afee5ebc26","deploy_id":"68404e77b6f0a80719094404"}
